@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luan da Silva Bueno</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f4f4f4;
+            color:#333333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#01183a;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header img{
+            width:170px;
+            height:170px;
+            border-radius:50%;
+            border:4px solid white;
+            object-fit:cover;
+            margin:20px 0;
+        }
+
+        nav{
+            background:#011027;
+            padding:15px;
+            position:sticky;
+            top:0;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#23b3ec;
+        }
+
+        main{
+            max-width:1100px;
+            margin:30px auto;
+            display:grid;
+            grid-template-columns:3fr 1fr;
+            gap:25px;
+            padding:20px;
+        }
+
+        section{
+            background:rgb(255, 255, 255);
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,.1);
+            margin-bottom:20px;
+        }
+
+        section h2{
+            color:#0d6efd;
+            margin-bottom:15px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        .projetos{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        article{
+            background:#eef4ff;
+            padding:20px;
+            border-radius:10px;
+            transition:.3s;
+        }
+
+        article:hover{
+            transform:translateY(-5px);
+        }
+
+        article h3{
+            margin-bottom:10px;
+            color:#084298;
+        }
+
+        aside{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,.1);
+            height:max-content;
+        }
+
+        aside h2{
+            color:#0d6efd;
+            margin-bottom:15px;
+        }
+
+        aside ul{
+            list-style:none;
+            padding:0;
+        }
+
+        aside li{
+            margin-bottom:12px;
+        }
+
+        footer{
+            background:#01183a;
+            color:white;
+            text-align:center;
+            padding:25px;
+            margin-top:30px;
+        }
+
+        @media(max-width:768px){
+
+            main{
+                grid-template-columns:1fr;
+            }
+
+            nav ul{
+                flex-direction:column;
+                align-items:center;
+                gap:15px;
+            }
+
+            header img{
+                width:140px;
+                height:140px;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+
+    <h1>Luan da Silva Bueno</h1>
+
+    <p>"Persistência, foco e evolução constante."</p>
+
+    <img 
+        src="C:\Users\Lucas Luan\Documents\ATIVIDADES\PROGRAMAÇÃO FRONT-END\foto-perfil.jpeg" 
+        alt="Foto de perfil">
+
+</header>
+
+<nav>
+
+    <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#extras">Extras</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+
+</nav>
+
+<main>
+
+    <div>
+
+        <section id="sobre">
+
+            <h2>Sobre Mim</h2>
+
+            <p>
+                Meu nome é Luan da Silva Bueno. Curso Análise e Desenvolvimento de Sistemas na Unicesumar.
+                Estou constantemente aprendendo novas linguagens e ferramentas para criar
+                aplicações modernas e eficientes.
+            </p>
+
+        </section>
+
+        <section id="habilidades">
+
+            <h2>Habilidades</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript (básico)</li>
+                <li>Lógica de Programação</li>
+            </ul>
+
+        </section>
+
+        <section id="projetos">
+
+            <h2>Projetos</h2>
+
+            <div class="projetos">
+
+                <article>
+
+                    <h3>Portfólio Pessoal</h3>
+
+                    <p>
+                        Site desenvolvido para apresentar minhas habilidades,
+                        experiências e projetos utilizando HTML e CSS responsivo.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Sistema de Lista de Tarefas</h3>
+
+                    <p>
+                        Aplicação web para organizar tarefas diárias, permitindo
+                        adicionar, editar e remover atividades de forma simples.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <aside id="extras">
+
+        <h2>Informações Extras</h2>
+
+        <p><strong>Hobbies:</strong></p>
+
+        <ul>
+            <li>Jogos</li>
+            <li>Programação</li>
+        </ul>
+    </aside>
+
+</main>
+
+<footer id="contato">
+
+    <p><strong>E-mail:</strong> luan@email.com</p>
+
+    <p>© 2026 Luan da Silva Bueno. Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
